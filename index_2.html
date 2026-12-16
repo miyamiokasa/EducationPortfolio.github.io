@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meriem Hamioud · Portfolio</title>
+<meta name="description" content="Portfolio of Meriem Hamioud, third-year computer science student (SCI) at Université Constantine 2, focused on artificial intelligence applied to computer networks.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F3FF;--ink:#1D1745;--mut:#5F5A8C;--line:#D9D4F3;--acc:#5B46D6;--warn:#C2307F;--card:#FFFFFF;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#130F2E;--ink:#EEEBFF;--mut:#ABA6D9;--line:#2F2964;--acc:#9A8CFF;--warn:#F472B6;--card:#1C1744;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Source Sans 3",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--acc)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+.brand{font:700 20px "Bricolage Grotesque",sans-serif;text-decoration:none;color:var(--ink)}
+.top nav{display:flex;gap:22px}.top nav a{color:var(--mut);text-decoration:none;font-weight:600}.top nav a:hover{color:var(--acc)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding:40px 0 56px}
+.over{color:var(--acc);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:14px;margin:0 0 12px}
+h1{font-size:clamp(40px,7vw,72px);font-weight:700;letter-spacing:-.02em}
+.lead{max-width:34em;margin:20px 0 0;font-size:19px}
+.seek{margin:14px 0 0;color:var(--mut);max-width:34em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+svg.net{width:100%;height:auto;max-height:340px;background:linear-gradient(135deg,#7A4BE8,#3B6FE0);border-radius:24px;padding:10px}
+.net line{stroke:rgba(255,255,255,.4);stroke-width:2}
+.net circle.n{fill:#fff;stroke:#CFC6FF;stroke-width:2.5}
+.net circle.bad{fill:#FF7AC6;stroke:#FF7AC6}
+.net .pulse{fill:none;stroke:#FF7AC6;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:p 2.4s ease-out infinite}
+.net text{fill:#FFE0F2;font:600 12px "Source Sans 3",sans-serif}
+@keyframes p{from{transform:scale(1);opacity:.8}to{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.net .pulse{animation:none;opacity:.5}html{scroll-behavior:auto}}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:30px;margin-bottom:22px}
+.edu{display:grid;grid-template-columns:150px 1fr;gap:8px 24px;max-width:760px;margin:0}
+.edu dt{color:var(--mut)}.edu dd{margin:0}
+.focus{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.focus li{border:1px solid var(--line);background:var(--card);padding:6px 14px;border-radius:999px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:21px}
+.st{font-size:15px;color:var(--mut)}
+.st::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--mut);margin-right:8px}
+.st.done::before{background:var(--acc)}.st.prog::before{background:var(--warn)}
+.card p{margin:0}.tools{color:var(--mut);font-size:15px}
+.empty{color:var(--mut)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+a.cc{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+a.cc:hover{border-color:var(--acc)}
+a.cc small{display:block;color:var(--mut);font-size:14px}
+a.cc span{font-weight:600}
+footer{padding:32px 0 48px;color:var(--mut);font-size:15px}
+#own{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
+#own .bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:10px 24px;max-width:1040px;margin:0 auto}
+.btn{font:600 15px "Source Sans 3",sans-serif;padding:9px 18px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.card .btn{padding:5px 12px;color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.panel{background:var(--card);color:var(--ink);padding:20px 24px;max-width:1040px;margin:0 auto;border:1px solid var(--line);border-radius:0 0 12px 12px;max-height:75vh;overflow:auto}
+.panel h3{font-size:22px;margin-bottom:12px}
+.panel p{margin:0 0 6px;color:var(--mut);font-size:15px}
+.panel label{display:block;margin-top:10px;font-weight:600;font-size:15px}
+.panel label.chk{font-weight:400;display:flex;gap:8px;align-items:center}
+.panel input[type=text],.panel input[type=password],.panel textarea,.panel select{display:block;width:100%;margin-top:4px;padding:9px 11px;font:400 16px "Source Sans 3",sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px}
+.msg{min-height:1.4em;margin:10px 0 0;color:var(--warn)}
+.lnk{font-size:14px;background:none;border:0;padding:4px;margin-left:8px;cursor:pointer;opacity:.4}.lnk:hover,.lnk:focus-visible{opacity:1}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:16px}.edu{grid-template-columns:1fr}.edu dd{margin-bottom:10px}.top nav{gap:14px}}
+</style>
+</head>
+<body>
+<div id="own"></div>
+<div class="wrap">
+<div class="top"><a class="brand" href="#">Meriem Hamioud</a>
+  <nav><a href="#education">Education</a><a href="#work">Projects</a><a href="#contact">Contact</a></nav></div>
+<header class="hero">
+  <div>
+    <p class="over">Computer Science · SCI</p>
+    <h1 id="name">Meriem Hamioud</h1>
+    <p class="lead">Third-year computer science student. I’m exploring how artificial intelligence can monitor, protect and optimise computer networks.</p>
+    <p class="seek" id="note"></p>
+    <div class="cta"><a class="btn" href="#contact">Get in touch</a><a class="btn ghost" id="cta2" href="#work">See my projects</a></div>
+  </div>
+  <svg class="net" viewBox="0 0 380 290" role="img" aria-label="Network diagram with one node flagged as an anomaly">
+    <g>
+      <line x1="50" y1="150" x2="130" y2="70"/><line x1="50" y1="150" x2="130" y2="235"/>
+      <line x1="130" y1="70" x2="210" y2="150"/><line x1="130" y1="235" x2="210" y2="150"/>
+      <line x1="210" y1="150" x2="285" y2="65"/><line x1="210" y1="150" x2="285" y2="235"/>
+      <line x1="285" y1="65" x2="335" y2="150"/><line x1="285" y1="235" x2="335" y2="150"/>
+      <line x1="130" y1="70" x2="205" y2="28"/><line x1="205" y1="28" x2="285" y2="65"/>
+    </g>
+    <g>
+      <circle class="n" cx="50" cy="150" r="11"/><circle class="n" cx="130" cy="70" r="11"/>
+      <circle class="n" cx="130" cy="235" r="11"/><circle class="n" cx="210" cy="150" r="14"/>
+      <circle class="n" cx="285" cy="65" r="11"/><circle class="n" cx="205" cy="28" r="9"/>
+      <circle class="n" cx="335" cy="150" r="11"/>
+      <circle class="pulse" cx="285" cy="235" r="11"/><circle class="n bad" cx="285" cy="235" r="11"/>
+    </g>
+    <text x="285" y="268" text-anchor="middle">anomaly detected</text>
+  </svg>
+</header>
+
+<section id="education">
+  <h2>Education</h2>
+  <dl class="edu">
+    <dt>Degree</dt><dd>Licence in Computer Science, specialty SCI</dd>
+    <dt>University</dt><dd id="school"></dd>
+    <dt>Level</dt><dd>Third year</dd>
+    <dt>Goal</dt><dd>Build a path that combines artificial intelligence and networks, starting with a hands-on internship.</dd>
+  </dl>
+</section>
+
+<section id="focus"><h2>Focus areas</h2><ul class="focus" id="focuslist"></ul></section>
+<section id="work"><h2>Projects</h2><div class="grid" id="projects"></div></section>
+<section id="contact"><h2>Contact</h2><div class="cgrid" id="links"></div></section>
+<footer>Education Portfolio<button class="lnk" id="ol" aria-label="Owner login">🔒</button></footer>
+</div>
+
+<script>
+/* STEP 1: paste your two Supabase values here (Project Settings → API) */
+const SB_URL="PASTE_PROJECT_URL_HERE";
+const SB_KEY="PASTE_PUBLIC_KEY_HERE";
+
+const READY=!/PASTE_/.test(SB_URL+SB_KEY);
+const BASE=SB_URL.replace(/\/$/,"");
+const DEFAULT={profile:{name:"Meriem Hamioud",school:"Université Constantine 2 – Abdelhamid Mehri",email:"meriem.hamioud@univ-constantine2.dz",phone:"0793673041",github:"https://github.com/miyamiokasa",linkedin:"https://www.linkedin.com/in/miyami-okasa-a1564141b/",note:""},
+focus:["AI for network management","Anomaly detection","AI and cybersecurity","AI and IoT networks"],
+projects:[{id:0,title:"Intelligent network monitoring with AI",description:"A machine-learning model that flags abnormal network behaviour from latency and packet-loss measurements, with the results shown on a dashboard.",tools:"Python, Machine Learning",status:"Planned",year:"",link:""}]};
+let D=JSON.parse(JSON.stringify(DEFAULT)),SES=null,KEEP=false,owner=false;
+const $=s=>document.querySelector(s);
+const https=v=>/^https:\/\//.test(v||"");
+function h(t,p,...k){const e=document.createElement(t);for(const a in(p||{})){const v=p[a];if(a.startsWith("on"))e.addEventListener(a.slice(2),v);else if(a==="class")e.className=v;else e.setAttribute(a,v)}k.forEach(x=>e.append(x));return e}
+
+/* ---------- Supabase (PostgreSQL) over its REST API ---------- */
+function store(){try{if(KEEP)localStorage.setItem("sb",JSON.stringify(SES));else localStorage.removeItem("sb")}catch(e){}}
+async function authReq(grant,body){
+  const r=await fetch(BASE+"/auth/v1/token?grant_type="+grant,{method:"POST",headers:{apikey:SB_KEY,"Content-Type":"application/json"},body:JSON.stringify(body)});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error(j.error_description||j.msg||j.message||"Login failed.");
+  return{access_token:j.access_token,refresh_token:j.refresh_token,exp:Date.now()+j.expires_in*1000};
+}
+async function refresh(){SES=await authReq("refresh_token",{refresh_token:SES.refresh_token});store()}
+async function api(path,o={}){
+  if(SES&&SES.exp-Date.now()<60000)await refresh();
+  const hd={apikey:SB_KEY,"Content-Type":"application/json"};
+  const t=SES?SES.access_token:(SB_KEY.startsWith("eyJ")?SB_KEY:null);
+  if(t)hd.Authorization="Bearer "+t;
+  if(o.prefer)hd.Prefer=o.prefer;
+  const r=await fetch(BASE+"/rest/v1"+path,{method:o.method||"GET",headers:hd,body:o.body?JSON.stringify(o.body):undefined});
+  if(!r.ok){
+    let m="";try{m=(await r.json()).message}catch(e){}
+    if(r.status===401||r.status===403)throw new Error("Not allowed. Log in again with the owner account.");
+    throw new Error(m||"Database error "+r.status);
+  }
+  return r.status===204?null:r.json().catch(()=>null);
+}
+async function load(){
+  if(READY){
+    try{
+      const [p,pr]=await Promise.all([api("/profile?select=*&id=eq.1"),api("/projects?select=*&order=created_at.desc")]);
+      if(p&&p[0]){for(const k in DEFAULT.profile)D.profile[k]=p[0][k]??"";D.focus=p[0].focus||[]}
+      D.projects=pr||[];
+    }catch(e){}
+  }
+  render();
+}
+
+/* ---------- page ---------- */
+function render(){
+  const p=D.profile;
+  $("#name").textContent=p.name;
+  $("#school").textContent=p.school;
+  $("#note").textContent=p.note||"";$("#note").hidden=!p.note;
+  document.title=p.name+" · Portfolio";
+  $("#focuslist").replaceChildren(...D.focus.map(f=>h("li",{},f)));
+  const pr=$("#projects");pr.replaceChildren();
+  if(!D.projects.length)pr.append(h("p",{class:"empty"},"Projects coming soon."));
+  D.projects.forEach(x=>{
+    const cls=x.status==="Completed"?"done":x.status==="In progress"?"prog":"";
+    const c=h("article",{class:"card"},h("span",{class:"st "+cls},x.status+(x.year?" · "+x.year:"")),h("h3",{},x.title));
+    if(x.description)c.append(h("p",{},x.description));
+    if(x.tools)c.append(h("span",{class:"tools"},"Tools: "+x.tools));
+    if(https(x.link))c.append(h("a",{href:x.link,target:"_blank",rel:"noopener"},"View project"));
+    if(owner){
+      let armed=false;
+      const del=h("button",{class:"btn ghost",onclick:async()=>{
+        if(!armed){armed=true;del.textContent="Confirm delete";return}
+        try{await api("/projects?id=eq."+x.id,{method:"DELETE"});await load();say("Project deleted.")}catch(e){say("Could not delete: "+e.message)}
+      }},"Delete");
+      c.append(h("div",{class:"row"},h("button",{class:"btn ghost",onclick:()=>projForm(x)},"Edit"),del));
+    }
+    pr.append(c);
+  });
+  const L=$("#links");L.replaceChildren();
+  const cc=(a,t,href,ext)=>L.append(h("a",Object.assign({class:"cc",href},ext?{target:"_blank",rel:"noopener"}:{}),h("small",{},a),h("span",{},t)));
+  if(p.email)cc("Email",p.email,"mailto:"+p.email);
+  if(p.phone)cc("Phone",p.phone,"tel:"+p.phone.replace(/[^\d+]/g,"").replace(/^0/,"+213"));
+  if(https(p.linkedin))cc("LinkedIn","View profile",p.linkedin,1);
+  if(https(p.github))cc("GitHub",p.github.replace("https://",""),p.github,1);
+}
+function say(t){const m=document.querySelector(".msg"),k=$("#hint");if(m)m.textContent=t;else if(k)k.textContent=t}
+function form(title,fields,v,submit){
+  const f=$("#fh");f.replaceChildren();
+  const w=h("div",{class:"panel"},h("h3",{},title)),inp={};
+  fields.forEach(x=>{
+    const i=x.t==="area"?h("textarea",{rows:3}):x.t==="sel"?h("select",{},...x.o.map(o=>h("option",{},o))):h("input",{type:"text"});
+    i.value=v[x.k]||"";inp[x.k]=i;w.append(h("label",{},x.l,i));
+  });
+  const msg=h("p",{class:"msg"});
+  w.append(msg,h("div",{class:"row"},
+    h("button",{class:"btn",onclick:async()=>{
+      const o={};for(const k in inp)o[k]=inp[k].value.trim();
+      msg.textContent="Saving…";
+      try{const e=await submit(o);if(e){msg.textContent=e;return}await load();f.replaceChildren();say("Saved to the database.")}
+      catch(err){msg.textContent="Could not save: "+err.message}
+    }},"Save"),
+    h("button",{class:"btn ghost",onclick:()=>f.replaceChildren()},"Cancel")));
+  f.append(w);Object.values(inp)[0].focus();
+}
+function projForm(x){
+  form(x?"Edit project":"Add a project",[
+    {k:"title",l:"Title"},{k:"description",l:"What it does",t:"area"},{k:"tools",l:"Tools (comma separated)"},
+    {k:"status",l:"Status",t:"sel",o:["Completed","In progress","Planned"]},{k:"year",l:"Year"},{k:"link",l:"Link (https://…, optional)"}
+  ],x||{status:"In progress"},async o=>{
+    if(!o.title)return"Add a title.";
+    if(o.link&&!https(o.link))return"Links must start with https://";
+    o.link=o.link||null;
+    if(x)await api("/projects?id=eq."+x.id,{method:"PATCH",body:o,prefer:"return=minimal"});
+    else await api("/projects",{method:"POST",body:o,prefer:"return=minimal"});
+    return null});
+}
+function profForm(){
+  form("Edit profile",[
+    {k:"name",l:"Name"},{k:"school",l:"University"},{k:"note",l:"Short note under the intro (optional)"},
+    {k:"email",l:"Email"},{k:"phone",l:"Phone"},
+    {k:"github",l:"GitHub link (https://…)"},{k:"linkedin",l:"LinkedIn link (https://…)"},{k:"focus",l:"Focus areas (comma separated)"}
+  ],Object.assign({},D.profile,{focus:D.focus.join(", ")}),async o=>{
+    if(!o.name)return"Add your name.";
+    if((o.github&&!https(o.github))||(o.linkedin&&!https(o.linkedin)))return"Links must start with https://";
+    o.focus=o.focus.split(",").map(s=>s.trim()).filter(Boolean);o.id=1;
+    await api("/profile",{method:"POST",body:o,prefer:"resolution=merge-duplicates,return=minimal"});
+    return null});
+}
+function ownerUI(){
+  owner=true;
+  $("#own").replaceChildren(h("div",{class:"bar"},h("strong",{},"Owner mode"),
+    h("span",{id:"hint"},"Changes are saved to your database."),
+    h("button",{class:"btn",onclick:()=>projForm(null)},"Add project"),
+    h("button",{class:"btn ghost",onclick:profForm},"Edit profile"),
+    h("button",{class:"btn ghost",onclick:()=>{try{localStorage.removeItem("sb")}catch(e){}location.reload()}},"Log out")),h("div",{id:"fh"}));
+  render();
+}
+function loginPanel(msgText){
+  const o=$("#own");
+  const em=h("input",{type:"text",autocomplete:"username"}),pw=h("input",{type:"password",autocomplete:"current-password"}),keep=h("input",{type:"checkbox"});
+  const msg=h("p",{class:"msg"},msgText||"");
+  const go=async()=>{
+    if(!READY){msg.textContent="The database isn’t connected yet. Paste your Supabase URL and key at the top of index.html.";return}
+    if(!em.value.trim()||!pw.value){msg.textContent="Enter your email and password.";return}
+    msg.textContent="Checking…";
+    try{SES=await authReq("password",{email:em.value.trim(),password:pw.value});KEEP=keep.checked;store();ownerUI()}
+    catch(e){SES=null;msg.textContent=e.message}
+  };
+  pw.addEventListener("keydown",e=>{if(e.key==="Enter")go()});
+  o.replaceChildren(h("div",{class:"panel"},h("h3",{},"Owner login"),
+    h("label",{},"Email",em),h("label",{},"Password",pw),h("label",{class:"chk"},keep,"Remember me on this device"),msg,
+    h("div",{class:"row"},h("button",{class:"btn",onclick:go},"Log in"),h("button",{class:"btn ghost",onclick:()=>o.replaceChildren()},"Cancel"))));
+  window.scrollTo(0,0);em.focus();
+}
+$("#ol").addEventListener("click",()=>{if(owner)return;if(SES)ownerUI();else loginPanel()});
+try{const t=localStorage.getItem("sb");if(t){SES=JSON.parse(t);KEEP=true}}catch(e){}
+load();
+</script>
+</body>
+</html>
